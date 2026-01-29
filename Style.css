@@ -1,0 +1,153 @@
+/* ===== Body ===== */
+body{
+  font-family: Tahoma, Arial, sans-serif;
+  background:#fff;              /* المتصفح أبيض */
+  display:flex;
+  justify-content:center;       /* وسط أفقياً */
+  align-items:center;           /* وسط عمودياً */
+  height:100vh;
+  margin:0;
+}
+
+/* ===== Calculatrice ===== */
+.calculator{
+  background:#000;              /* calculatrice كحلة */
+  padding:20px;
+  border-radius:12px;
+  width:320px;
+  box-shadow:0 0 15px rgba(0,0,0,.3);
+}
+
+/* ===== Display ===== */
+#display{
+  width:100%;
+  height:50px;
+  font-size:22px;
+  margin-bottom:10px;
+  text-align:right;
+  padding:8px;
+  border:1px solid #444;
+  background:#000;              /* شاشة كحلة */
+  color:#fff;                   /* كتابة بيضاء */
+  font-family: Tahoma, Arial, sans-serif;
+}
+
+/* ===== Buttons Grid ===== */
+.buttons{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:8px;
+}
+
+/* ===== Buttons Base ===== */
+button{
+  padding:15px;
+  font-size:18px;
+  cursor:pointer;
+  border-radius:5px;
+  border:none;
+  color:#fff;
+  font-family: Tahoma, Arial, sans-serif;
+  transition:0.2s;
+}
+
+/* ===== Buttons Colors ===== */
+
+/* أرقام + نقطة (كحلة عادية) */
+button[data-val="0"],
+button[data-val="1"],
+button[data-val="2"],
+button[data-val="3"],
+button[data-val="4"],
+button[data-val="5"],
+button[data-val="6"],
+button[data-val="7"],
+button[data-val="8"],
+button[data-val="9"],
+button[data-val="."]{
+  background:#000;  /* أرقام كحلة */
+  color:#fff;
+}
+
+/* زر = أبيض */
+#equal{
+  background:#fff;
+  color:#000;
+  border:1px solid #ccc;
+  font-weight:bold;
+}
+
+/* أزرار العمليات و () و C و back */
+button[data-val="+"],
+button[data-val="-"],
+button[data-val="*"],
+button[data-val="/"],
+button[data-val="("],
+button[data-val=")"],
+#clear,
+#back{
+  background:#1e90ff;  /* أزرق */
+  color:#fff;
+}
+
+/* Hover effect */
+button:hover{
+  filter: brightness(1.1);
+}
+
+/* ===== Historique ===== */
+.history{
+  margin-top:15px;
+}
+
+.history h3{
+  margin-bottom:8px;
+  color:#fff;
+  font-size:14px;
+  font-family: Tahoma, Arial, sans-serif;
+}
+
+/* زر toggle historique */
+#toggleHistory{
+  background:#444;
+  color:#fff;
+  border:none;
+  padding:6px 10px;
+  border-radius:5px;
+  cursor:pointer;
+  font-size:12px;
+  margin-bottom:6px;
+  font-family: Tahoma, Arial, sans-serif;
+}
+
+#toggleHistory:hover{
+  background:#555;
+}
+
+/* historique buttons */
+#historyList{
+  list-style:none;
+  padding:0;
+  margin:0;
+  display:none;       /* مخفي بالأول */
+  flex-direction:column;
+  gap:6px;
+}
+
+#historyList li{
+  background:#111;        /* زر كحل */
+  color:#fff;             /* كتابة بيضاء */
+  padding:8px 10px;
+  border-radius:6px;
+  font-size:12px;
+  border:1px solid #444;
+  cursor:pointer;
+  transition:0.2s;
+  font-family: Tahoma, Arial, sans-serif;
+}
+
+#historyList li:hover{
+  background:#222;
+}
+
+

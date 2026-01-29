@@ -1,0 +1,54 @@
+<!-- ================= index.html ================= -->
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Calculatrice JS</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="calculator">
+  <input type="text" id="display" readonly>
+
+  <div class="buttons">
+    <button data-val="7">7</button>
+    <button data-val="8">8</button>
+    <button data-val="9">9</button>
+    <button data-val="/">/</button>
+
+    <button data-val="4">4</button>
+    <button data-val="5">5</button>
+    <button data-val="6">6</button>
+    <button data-val="*">*</button>
+
+    <button data-val="1">1</button>
+    <button data-val="2">2</button>
+    <button data-val="3">3</button>
+    <button data-val="-">-</button>
+
+    <button data-val="0">0</button>
+    <button data-val=".">.</button>
+    <button id="equal">=</button>
+    <button data-val="+">+</button>
+
+    <button data-val="(">(</button>
+    <button data-val=")">)</button>
+    <button id="back">⌫</button>
+    <button id="clear">C</button>
+  </div>
+
+  <div class="history">
+    <h3>Historique</h3>
+ <button id="toggleHistory">Historique</button>
+<ul id="historyList" style="display:none;"></ul>
+
+    <ul id="historyList"></ul>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
+
